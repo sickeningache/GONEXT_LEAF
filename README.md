@@ -3,6 +3,7 @@
 An early version of GONEXT with limited access compared to the full app.
 
 **Website:** https://sickeningache.github.io/GONEXT_LEAF/
+**Discord:** https://discord.gg/XQgFRWExYW
 
 ## Download
 
@@ -19,6 +20,10 @@ SHA-256 of `GONEXT_LEAF_1.0.0-TA_SETUP.exe`:
 `0AF0EE373CEE1C9DB5087CD9CEE3461C04736DD7322A0DF281E5AAB669D192F2`
 
 To check it in PowerShell, run `Get-FileHash .\GONEXT_LEAF_1.0.0-TA_SETUP.exe -Algorithm SHA256`. If the result is different, don't run the file and download it again.
+
+## Feedback and issues
+
+Found a bug or have an idea? Join the Discord and tell us: https://discord.gg/XQgFRWExYW
 
 ## About this repository
 
