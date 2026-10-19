@@ -13,7 +13,7 @@
 <body>
 <header class="top">
   <a class="brand" href="#top">GONEXT_LEAF</a>
-  <nav><a href="#features">FEATURES</a><a href="#trial">ACCESS</a><a href="#install">INSTALL</a></nav>
+  <nav><a href="#features">FEATURES</a><a href="#trial">ACCESS</a><a href="#install">INSTALL</a><a href="#feedback" id="nav-dc" hidden>DISCORD</a></nav>
 </header>
 
 <main id="top">
@@ -23,7 +23,10 @@
     <h1 data-letters>GONEXT_LEAF</h1>
     <p class="lead">An early version of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. This release has limited access compared to the full app that is still to come.</p>
     <div class="dl">
-      <a class="btn primary" id="dl-btn" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
+      <div class="btns">
+        <a class="btn primary" id="dl-btn" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
+        <a class="btn dc" id="dc-btn" href="#feedback" target="_blank" rel="noopener noreferrer" hidden>JOIN_THE_DISCORD</a>
+      </div>
       <p class="dl-meta" id="dl-meta">Windows 10 or 11, 64-bit</p>
     </div>
   </section>
@@ -74,6 +77,14 @@
         <span>SHA-256</span><code id="hash"></code>
         <p>To check your download, open PowerShell in the folder and run <code id="hash-cmd">Get-FileHash .\GONEXT_LEAF_1.0.0-TA_SETUP.exe</code>. The two values must be identical.</p>
       </div>
+    </div>
+  </section>
+
+  <section id="feedback" class="block" hidden>
+    <h2>FEEDBACK_AND_ISSUES</h2>
+    <div class="callout">
+      <p><strong>Found a bug or have an idea?</strong> This is an early version, and what you report decides what the full app becomes. Join the Discord to leave feedback, report problems, ask for help and hear about every new version first.</p>
+      <a class="btn dc big" id="dc-btn2" href="#feedback" target="_blank" rel="noopener noreferrer">JOIN_THE_DISCORD</a>
     </div>
   </section>
 

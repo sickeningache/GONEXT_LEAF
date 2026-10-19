@@ -7,6 +7,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+[hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 400 14px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
 code, kbd { font-family: var(--font); }
@@ -30,6 +31,11 @@ h1 span { display: inline-block; }
 .btn:hover { background: var(--surface-2); }
 .btn.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); } .btn.primary:hover { background: #e4f0ee; transform: translateY(-1px); }
 .btn[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn.dc { border-color: var(--ok); color: var(--ok); } .btn.dc:hover { background: var(--ok); color: var(--bg); }
+.btn.dc.big { height: 54px; padding: 0 34px; font-size: 13px; background: var(--ok); color: var(--bg); } .btn.dc.big:hover { background: #a6efc5; transform: translateY(-1px); }
+.callout { border: 1px solid var(--ok); background: var(--surface); padding: clamp(18px, 3vw, 28px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+.callout p { margin: 0; color: var(--fg-2); max-width: 58ch; } .callout strong { color: var(--fg); }
 .dl-meta { margin: 12px 0 0; font-size: 11px; letter-spacing: .08em; color: var(--fg-3); }
 .block { max-width: var(--max); margin: 0 auto; padding: clamp(36px, 6vw, 64px) var(--gut); border-top: 1px solid var(--line); }
 h2 { margin: 0 0 24px; font-size: 12px; letter-spacing: .2em; font-weight: 700; color: var(--fg-2); }

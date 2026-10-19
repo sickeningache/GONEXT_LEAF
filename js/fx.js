@@ -10,7 +10,7 @@
   const h1 = document.querySelector('h1[data-letters]'); if (h1) letters(h1, 0);
 
   // scroll reveal
-  const targets = [...document.querySelectorAll('.block h2, .grid article, .split p, .steps li, .card, .note, .shots figure')];
+  const targets = [...document.querySelectorAll('.block h2, .grid article, .split p, .steps li, .card, .callout, .note, .shots figure')];
   let io = null;
   if (!reduced && 'IntersectionObserver' in window) {
     targets.forEach((el, i) => { el.classList.add('rv'); });

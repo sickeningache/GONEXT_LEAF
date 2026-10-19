@@ -5,7 +5,7 @@
 // The webhook address is a secret. It is only ever read from the environment and never printed.
 const fs = require('fs');
 
-const COLOR = 0x00342e;                     // teal accent of the embed's left bar
+const COLOR = 0x14b8a6;                     // teal accent of the embed's left bar
 const HOOK_RE = /^https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/[\w-]+$/;
 
 function validWebhook(url) { return typeof url === 'string' && HOOK_RE.test(url.trim()); }
@@ -30,7 +30,7 @@ function buildPayload(release, repo, opts = {}) {
   const lines = [
     news ? clip(news, 1200) : 'A new version of GONEXT_LEAF is ready to download.',
     '',
-    `**[DOWNLOAD_PAGE](${site})**  ·  [Release notes](${release.html_url})`,
+    `**[DOWNLOAD_PAGE](${site})**  ·  [Release notes](${release.html_url})` + (opts.discord ? `  ·  [Feedback and issues](${opts.discord})` : ''),
   ];
   const fields = [
     { name: 'VERSION', value: `\`${version}\``, inline: true },
@@ -58,6 +58,14 @@ function buildPayload(release, repo, opts = {}) {
   return payload;
 }
 
+// The Discord invite from site.config.js, if one is set there.
+function discordInvite() {
+  try {
+    const m = /discordUrl:\s*'(https:\/\/(?:discord\.gg|discord\.com\/invite)\/[\w-]+\/?)'/.exec(fs.readFileSync(require('path').join(__dirname, '..', 'site.config.js'), 'utf8'));
+    return m ? m[1] : '';
+  } catch { return ''; }
+}
+
 async function latestRelease(repo, token) {
   const res = await fetch(`https://api.github.com/repos/${repo}/releases?per_page=1`, {
     headers: { 'User-Agent': 'announce', Accept: 'application/vnd.github+json', ...(token ? { Authorization: `Bearer ${token}` } : {}) },
@@ -77,7 +85,7 @@ async function main() {
   if (ev && fs.existsSync(ev)) { try { release = JSON.parse(fs.readFileSync(ev, 'utf8')).release || null; } catch { /* manual run */ } }
   if (!release) release = await latestRelease(repo, process.env.GITHUB_TOKEN);
 
-  const payload = buildPayload(release, repo, { ping: process.env.DISCORD_PING });
+  const payload = buildPayload(release, repo, { ping: process.env.DISCORD_PING, discord: discordInvite() });
   if (dry) { console.log(JSON.stringify(payload, null, 2)); return; }
 
   const hook = process.env.DISCORD_WEBHOOK_URL;
