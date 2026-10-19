@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GONEXT_LEAF / DOWNLOAD</title>
+<meta name="description" content="Early, limited-access version of GONEXT, a Dead by Daylight companion for Windows: map callouts, shader management and an in-game map overlay.">
+<meta name="theme-color" content="#00342E">
+<link rel="icon" href="assets/favicon.ico">
+<script>try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro'); } catch (e) {}</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">GONEXT_LEAF</a>
+  <nav><a href="#features">FEATURES</a><a href="#trial">ACCESS</a><a href="#install">INSTALL</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <i class="pat" aria-hidden="true"></i>
+    <p class="eyebrow">DBD_COMPANION <span id="ver">V1.0.0-TA</span></p>
+    <h1 data-letters>GONEXT_LEAF</h1>
+    <p class="lead">An early version of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. This release has limited access compared to the full app that is still to come.</p>
+    <div class="dl">
+      <a class="btn primary" id="dl-btn" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
+      <p class="dl-meta" id="dl-meta">Windows 10 or 11, 64-bit</p>
+    </div>
+  </section>
+
+  <section id="features" class="block">
+    <h2>FEATURES</h2>
+    <div class="grid">
+      <article><h3>CLOCK_CALLOUTS</h3><p>Keep map pictures in bundles, one picture per map. Switch bundles whenever you like and make as many as you want.</p></article>
+      <article><h3>MAP_DETECTION</h3><p>While Dead by Daylight is the active window, GONEXT_LEAF reads the map name from the screen and finds the matching picture. It is on by default.</p></article>
+      <article><h3>OVERLAY</h3><p>The detected map's picture appears on top of the game where you placed it. Move it, resize it, lock it, set its opacity. Show or hide it with <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>O</kbd>.</p></article>
+      <article><h3>SHADER_MANAGEMENT</h3><p>Point it at your ReShade folder and manage presets and shader files without digging through Explorer.</p></article>
+      <article><h3>TRAY_AND_STARTUP</h3><p>Close it to the tray and it keeps watching for the game. Optionally open on startup, straight into the tray.</p></article>
+      <article><h3>LOCAL_ONLY</h3><p>No account and no online login. Your pictures and settings stay on your PC.</p></article>
+    </div>
+    <div class="shots" id="shots" hidden></div>
+  </section>
+
+  <section id="trial" class="block">
+    <h2>ACCESS_PERIOD</h2>
+    <div class="split">
+      <p>This build is a <strong>14 day access version</strong>. The 14 days start the first time you open the app, and the app shows how much time is left in Settings.</p>
+      <p>When the period ends the app locks. Uninstalling and reinstalling does not start a new period on the same PC.</p>
+    </div>
+  </section>
+
+  <section id="install" class="block">
+    <h2>INSTALL</h2>
+    <ol class="steps">
+      <li><b>01</b><span>Download <code id="fname">GONEXT_LEAF_1.0.0-TA_SETUP.exe</code> and run it.</span></li>
+      <li><b>02</b><span>Pick the install folder and the options: desktop shortcut, Start menu shortcut, open on startup. They are all on by default.</span></li>
+      <li><b>03</b><span>Press Install. When it finishes, open GONEXT_LEAF from the last page, the desktop, or by typing its name in the Start menu.</span></li>
+      <li><b>04</b><span>Add your map pictures to a bundle on the CLOCK_CALLOUTS page. The overlay needs a picture for a map before it can show it.</span></li>
+    </ol>
+    <p class="note">It installs for your own user account only and does not ask for administrator rights. Uninstall it from Windows Settings, Apps, or from the app's own Settings page.</p>
+  </section>
+
+  <section id="download" class="block">
+    <h2>DOWNLOAD</h2>
+    <div class="card">
+      <dl>
+        <dt>VERSION</dt><dd id="d-ver">V1.0.0-TA</dd>
+        <dt>FILE</dt><dd id="d-file">GONEXT_LEAF_1.0.0-TA_SETUP.exe</dd>
+        <dt>INSTALLED_SIZE</dt><dd id="d-size">—</dd>
+        <dt>REQUIRES</dt><dd>Windows 10 or 11, 64-bit</dd>
+      </dl>
+      <a class="btn primary" id="dl-btn2" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
+      <div class="hash" id="hash-box" hidden>
+        <span>SHA-256</span><code id="hash"></code>
+        <p>To check your download, open PowerShell in the folder and run <code id="hash-cmd">Get-FileHash .\GONEXT_LEAF_1.0.0-TA_SETUP.exe</code>. The two values must be identical.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>GONEXT_LEAF <span id="ver2">V1.0.0-TA</span></span>
+  <span id="contact" hidden></span>
+  <div class="ruler" aria-hidden="true"><div class="ruler-track"></div></div>
+  <span class="fine">Not affiliated with or endorsed by Behaviour Interactive. Dead by Daylight is a trademark of its owner.</span>
+</footer>
+
+<script src="site.config.js"></script>
+<script src="js/site.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

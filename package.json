@@ -1,0 +1,11 @@
+{
+  "name": "leaf-grace-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static download page for GONEXT_LEAF",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "stamp": "node scripts/stamp.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
