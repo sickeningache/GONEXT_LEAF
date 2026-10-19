@@ -1,0 +1,24 @@
+name: Announce on Discord
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:          # the "Run workflow" button: sends the latest release again, handy for a test
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send the announcement
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_PING: ${{ vars.DISCORD_PING }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/announce.js
