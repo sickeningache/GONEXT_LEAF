@@ -7,7 +7,7 @@ window.SITE = {
   downloadUrl: 'https://github.com/sickeningache/GONEXT_LEAF/releases/download/V1.0.0-TA/GONEXT_LEAF_1.0.0-TA_SETUP.exe',                 // empty = the button shows COMING_SOON
   fileName: 'GONEXT_LEAF_1.0.0-TA_SETUP.exe',
   size: '347 MB',                      // installed size on disk (the size of dist\win-unpacked), shown on the page
-  sha256: '0AF0EE373CEE1C9DB5087CD9CEE3461C04736DD7322A0DF281E5AAB669D192F2',                      // filled in by the stamp script
+  sha256: '8392FC898206E2CB641E2445C4770C4998DE1BF39E9B098F5DFE6E4998358029',                      // filled in by the stamp script
   discordUrl: 'https://discord.gg/XQgFRWExYW',                  // Discord invite link (https://discord.gg/...). Empty = the Join buttons and the FEEDBACK section are hidden
   contact: '',                     // e.g. a Discord invite or an email address; empty = hidden
   screenshots: [],                 // e.g. [{ src: 'assets/overlay.png', caption: 'OVERLAY' }]
