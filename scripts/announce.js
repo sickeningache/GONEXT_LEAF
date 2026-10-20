@@ -5,7 +5,7 @@
 // The webhook address is a secret. It is only ever read from the environment and never printed.
 const fs = require('fs');
 
-const COLOR = #00342E;                     // teal accent of the embed's left bar
+const COLOR = 0x00342e;                     // teal accent of the embed's left bar
 const HOOK_RE = /^https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/[\w-]+$/;
 
 function validWebhook(url) { return typeof url === 'string' && HOOK_RE.test(url.trim()); }
