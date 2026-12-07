@@ -2,6 +2,18 @@
 // The app's update card links to patches.html#v<version>, so `version` must match the release (1.0.0, 1.1.0, ...).
 window.PATCHES = [
   {
+    version: '1.0.2',
+    date: '2026-12-07',
+    title: 'Map search and update card',
+    notes: [
+      'The map search (Alt+Shift+S) now only opens while Dead by Daylight is open and in front.',
+      'New updates now show up in the app within a few minutes of release, and right away when you open the app window.',
+      'Fixed stray "null" text on the update card while an update downloads.',
+      'Removed two unused map pictures (an extra Midwich picture and Treatment Theater), so the download is slightly smaller.',
+      'Settings: click the map search shortcut to change it, then press the new keys. Clicking elsewhere or an invalid combination keeps the old one. The ACTIVE status and Reset to default are gone; a warning appears only if another app already uses the shortcut.',
+    ],
+  },
+  {
     version: '1.0.1',
     date: '2026-12-07',
     title: 'New callouts and map order',
