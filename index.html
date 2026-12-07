@@ -4,38 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GONEXT_LEAF // DOWNLOAD</title>
-<meta name="description" content="Early, limited-access version of GONEXT, a Dead by Daylight companion for Windows: map callouts, shader management and an in-game map overlay.">
+<meta name="description" content="Open beta of GONEXT, a Dead by Daylight companion for Windows: map callouts, shader management and an in-game map overlay.">
 <meta name="theme-color" content="#00342E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GONEXT">
 <meta property="og:title" content="GONEXT_LEAF // DOWNLOAD">
-<meta property="og:description" content="An early version of GONEXT, a Dead by Daylight companion for Windows. Map detection, an in-game callout overlay and ReShade management. 14 day access.">
+<meta property="og:description" content="Open beta of GONEXT, a Dead by Daylight companion for Windows. Map detection, an in-game callout overlay and ReShade management.">
 <meta property="og:url" content="https://sickeningache.github.io/GONEXT_LEAF/">
 <meta property="og:image" content="https://sickeningache.github.io/GONEXT_LEAF/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="GONEXT_LEAF, early access Dead by Daylight companion for Windows">
+<meta property="og:image:alt" content="GONEXT_LEAF, open beta of a Dead by Daylight companion for Windows">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GONEXT_LEAF // DOWNLOAD">
-<meta name="twitter:description" content="An early version of GONEXT, a Dead by Daylight companion for Windows. Map detection, an in-game callout overlay and ReShade management.">
+<meta name="twitter:description" content="Open beta of GONEXT, a Dead by Daylight companion for Windows. Map detection, an in-game callout overlay and ReShade management.">
 <meta name="twitter:image" content="https://sickeningache.github.io/GONEXT_LEAF/assets/og.png">
 <link rel="icon" href="assets/favicon.ico">
-<script>try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro'); } catch (e) {}</script>
+<script>try { var r = matchMedia('(prefers-reduced-motion: reduce)').matches, n = sessionStorage.getItem('gnl-nav'); sessionStorage.removeItem('gnl-nav'); if (!r) document.documentElement.classList.add(n ? 'pg-enter' : 'intro'); } catch (e) {}</script>
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#top">GONEXT_LEAF</a>
-  <nav><a href="#features">FEATURES</a><a href="#trial">ACCESS</a><a href="#install">INSTALL</a><a href="#feedback" id="nav-dc" hidden>DISCORD</a></nav>
+  <nav><a href="#features">FEATURES</a><a href="#beta">OPEN_BETA</a><a href="#patch" id="nav-patch" hidden>PATCHES</a><a href="#install">INSTALL</a><a href="#feedback" id="nav-dc" hidden>DISCORD</a></nav>
 </header>
 
 <main id="top">
   <section class="hero">
     <i class="pat" aria-hidden="true"></i>
-    <p class="eyebrow">DBD_COMPANION <span id="ver">V1.0.0-TA</span></p>
+    <p class="eyebrow">DBD_COMPANION <span id="ver">V1.0.0</span></p>
     <h1 data-letters>GONEXT_LEAF</h1>
-    <p class="lead">An early version of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. This release has limited access compared to the full app that is still to come.</p>
+    <p class="lead">Open beta of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. Anyone can download and use it, with no time limit.</p>
     <div class="dl">
       <div class="btns">
         <a class="btn primary" id="dl-btn" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
@@ -50,7 +50,7 @@
     <div class="grid">
       <article><h3>CLOCK_CALLOUTS</h3><p>Keep map pictures in bundles, one picture per map. Switch bundles whenever you like and make as many as you want.</p></article>
       <article><h3>MAP_DETECTION</h3><p>While Dead by Daylight is the active window, GONEXT_LEAF reads the map name from the screen and finds the matching picture. It is on by default.</p></article>
-      <article><h3>OVERLAY</h3><p>The detected map's picture appears on top of the game where you placed it. Move it, resize it, lock it, set its opacity. Show or hide it with <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>O</kbd>.</p></article>
+      <article><h3>OVERLAY</h3><p>The detected map's picture appears on top of the game where you placed it. Move it, resize it, lock it, set its opacity. Show or hide it with <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>H</kbd>. If detection misses a map, press <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>S</kbd>, type its name and press Enter to show it by hand.</p></article>
       <article><h3>SHADER_MANAGEMENT</h3><p>Point it at your ReShade folder and manage presets and shader files without digging through Explorer.</p></article>
       <article><h3>TRAY_AND_STARTUP</h3><p>Close it to the tray and it keeps watching for the game. Optionally open on startup, straight into the tray.</p></article>
       <article><h3>LOCAL_ONLY</h3><p>No account and no online login. Your pictures and settings stay on your PC.</p></article>
@@ -58,18 +58,35 @@
     <div class="shots" id="shots" hidden></div>
   </section>
 
-  <section id="trial" class="block">
-    <h2>ACCESS_PERIOD</h2>
+  <section id="beta" class="block">
+    <h2>OPEN_BETA</h2>
     <div class="split">
-      <p>This build is a <strong>14 day access version</strong>. The 14 days start the first time you open the app, and the app shows how much time is left in Settings.</p>
-      <p>When the period ends the app locks. Uninstalling and reinstalling does not start a new period on the same PC.</p>
+      <p>GONEXT_LEAF is in <strong>open beta</strong>. Anyone can download and use it, and there is no time limit.</p>
+      <p>Some things are still rough and the app changes often, so expect bugs and updates. What you report decides what gets fixed and added next.</p>
     </div>
+  </section>
+
+  <section id="patch" class="block" hidden>
+    <h2>LATEST_PATCH</h2>
+    <a class="ph ph-link" id="patch-card" href="patches.html" aria-label="Open the patch notes">
+      <i class="pat" aria-hidden="true"></i>
+      <div class="ph-side">
+        <span class="ph-tag">NEW</span>
+        <span class="ph-ver" id="p-ver">V1.0.0</span>
+        <span class="ph-date" id="p-date"></span>
+      </div>
+      <div class="ph-body">
+        <h3 class="ph-title" id="p-title"></h3>
+        <ul class="ph-notes" id="p-notes"></ul>
+        <span class="ph-more"><span id="p-more">READ_THE_PATCH_NOTES</span> <i aria-hidden="true">&rarr;</i></span>
+      </div>
+    </a>
   </section>
 
   <section id="install" class="block">
     <h2>INSTALL</h2>
     <ol class="steps">
-      <li><b>01</b><span>Download <code id="fname">GONEXT_LEAF_1.0.0-TA_SETUP.exe</code> and run it.</span></li>
+      <li><b>01</b><span>Download <code id="fname">GONEXT_LEAF_1.0.0_SETUP.exe</code> and run it.</span></li>
       <li><b>02</b><span>Pick the install folder and the options: desktop shortcut, Start menu shortcut, open on startup. They are all on by default.</span></li>
       <li><b>03</b><span>Press Install. When it finishes, open GONEXT_LEAF from the last page, the desktop, or by typing its name in the Start menu.</span></li>
       <li><b>04</b><span>Add your map pictures to a bundle on the CLOCK_CALLOUTS page. The overlay needs a picture for a map before it can show it.</span></li>
@@ -81,23 +98,19 @@
     <h2>DOWNLOAD</h2>
     <div class="card">
       <dl>
-        <dt>VERSION</dt><dd id="d-ver">V1.0.0-TA</dd>
-        <dt>FILE</dt><dd id="d-file">GONEXT_LEAF_1.0.0-TA_SETUP.exe</dd>
+        <dt>VERSION</dt><dd id="d-ver">V1.0.0</dd>
+        <dt>FILE</dt><dd id="d-file">GONEXT_LEAF_1.0.0_SETUP.exe</dd>
         <dt>INSTALLED_SIZE</dt><dd id="d-size">—</dd>
         <dt>REQUIRES</dt><dd>Windows 10 or 11, 64-bit</dd>
       </dl>
       <a class="btn primary" id="dl-btn2" href="#download" aria-disabled="true">DOWNLOAD_FOR_WINDOWS</a>
-      <div class="hash" id="hash-box" hidden>
-        <span>SHA-256</span><code id="hash"></code>
-        <p>To check your download, open PowerShell in the folder and run <code id="hash-cmd">Get-FileHash .\GONEXT_LEAF_1.0.0-TA_SETUP.exe</code>. The two values must be identical.</p>
-      </div>
     </div>
   </section>
 
   <section id="feedback" class="block" hidden>
     <h2>FEEDBACK_AND_ISSUES</h2>
     <div class="callout">
-      <p><strong>Found a bug or have an idea?</strong> This is an early version, and what you report decides what the full app becomes. Join the Discord to leave feedback, report problems, ask for help and hear about every new version first.</p>
+      <p><strong>Found a bug or have an idea?</strong> This is an open beta, and what you report decides what gets fixed and added next. Join the Discord to leave feedback, report problems, ask for help and hear about every new version first.</p>
       <a class="btn dc big" id="dc-btn2" href="#feedback" target="_blank" rel="noopener noreferrer">JOIN_THE_DISCORD</a>
     </div>
   </section>
@@ -105,14 +118,16 @@
 </main>
 
 <footer>
-  <span>GONEXT_LEAF <span id="ver2">V1.0.0-TA</span></span>
+  <span>GONEXT_LEAF <span id="ver2">V1.0.0</span></span>
   <span id="contact" hidden></span>
   <div class="ruler" aria-hidden="true"><div class="ruler-track"></div></div>
   <span class="fine">Not affiliated with or endorsed by Behaviour Interactive. Dead by Daylight is a trademark of its owner.</span>
 </footer>
 
 <script src="site.config.js"></script>
+<script src="patches.config.js"></script>
 <script src="js/site.js"></script>
 <script src="js/fx.js"></script>
+<script src="js/nav.js"></script>
 </body>
 </html>

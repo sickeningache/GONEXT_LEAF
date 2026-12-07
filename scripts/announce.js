@@ -5,7 +5,7 @@
 // The webhook address is a secret. It is only ever read from the environment and never printed.
 const fs = require('fs');
 
-const COLOR = 0x00342e;                     // teal accent of the embed's left bar
+const COLOR = 0x14b8a6;                     // teal accent of the embed's left bar
 const HOOK_RE = /^https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/[\w-]+$/;
 
 function validWebhook(url) { return typeof url === 'string' && HOOK_RE.test(url.trim()); }
@@ -16,7 +16,6 @@ function whatsNew(body) {
   return m ? m[1].trim() : '';
 }
 function clip(s, n) { s = String(s || ''); return s.length <= n ? s : s.slice(0, n - 1).trimEnd() + '…'; }
-function sha(body) { const m = /\b([A-Fa-f0-9]{64})\b/.exec(body || ''); return m ? m[1].toUpperCase() : ''; }
 function mb(bytes) { const v = bytes / 1048576; return v >= 10 ? `${Math.floor(v)} MB` : `${v.toFixed(1)} MB`; }
 
 function buildPayload(release, repo, opts = {}) {
@@ -25,7 +24,6 @@ function buildPayload(release, repo, opts = {}) {
   const asset = (release.assets || []).find((a) => /\.exe$/i.test(a.name)) || null;
   const news = whatsNew(release.body);
   const version = String(release.name || release.tag_name || '').replace(/^GONEXT_LEAF\s+/i, '') || String(release.tag_name);
-  const hash = sha(release.body);
 
   const lines = [
     news ? clip(news, 1200) : 'A new version of GONEXT_LEAF is ready to download.',
@@ -37,7 +35,6 @@ function buildPayload(release, repo, opts = {}) {
     { name: 'PLATFORM', value: '`Windows 10 / 11`', inline: true },
   ];
   if (asset) fields.push({ name: 'DOWNLOAD', value: `\`${mb(asset.size)}\``, inline: true });
-  if (hash) fields.push({ name: 'SHA-256', value: '```' + hash + '```', inline: false });
 
   const ping = (opts.ping || '').trim();
   const payload = {
@@ -51,7 +48,7 @@ function buildPayload(release, repo, opts = {}) {
       description: lines.join('\n'),
       color: COLOR,
       fields,
-      footer: { text: release.prerelease ? 'GONEXT_LEAF  ·  early access' : 'GONEXT_LEAF' },
+      footer: { text: release.prerelease ? 'GONEXT_LEAF  ·  open beta' : 'GONEXT_LEAF' },
       timestamp: release.published_at || new Date().toISOString(),
     }],
   };
@@ -96,4 +93,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
-module.exports = { buildPayload, whatsNew, sha, validWebhook, mb };
+module.exports = { buildPayload, whatsNew, validWebhook, mb };

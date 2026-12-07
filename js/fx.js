@@ -10,7 +10,7 @@
   const h1 = document.querySelector('h1[data-letters]'); if (h1) letters(h1, 0);
 
   // scroll reveal
-  const targets = [...document.querySelectorAll('.block h2, .grid article, .split p, .steps li, .card, .callout, .note, .shots figure')];
+  const targets = [...document.querySelectorAll('.block h2, .grid article, .split p, .steps li, .card, .ph, .callout, .note, .shots figure')];
   let io = null;
   if (!reduced && 'IntersectionObserver' in window) {
     targets.forEach((el, i) => { el.classList.add('rv'); });
@@ -25,12 +25,12 @@
     document.querySelectorAll('.block[id]').forEach((s) => so.observe(s));
   }
 
-  if (reduced) { root.classList.remove('intro'); startPage(); return; }
+  if (reduced || !root.classList.contains('intro')) { root.classList.remove('intro'); startPage(); return; }   // no opening when arriving from another page of the site
 
   // opening sequence: same composition as the app's (rings, brackets, rules, letters, 40-cell bar, steps, count), then fade into the page
   const cells = Array.from({ length: 40 }, () => h('i'));
   const title = h('div', { class: 'bf-title' }); [...'GONEXT_LEAF'].forEach((c, i) => title.append(h('span', { style: { animationDelay: `${500 + i * 65}ms` } }, c)));
-  const STEPS = ['PAGE_ASSETS', 'RELEASE_INFO', 'CHECKSUM', 'DOWNLOAD_LINK'];
+  const STEPS = ['PAGE_ASSETS', 'RELEASE_INFO', 'VERSION_INFO', 'DOWNLOAD_LINK'];
   const stepEls = STEPS.map((n) => h('li', {}, h('span', {}, n), h('span', { class: 'ok' }, 'OK')));
   const label = h('div', { class: 'boot-label' }, 'INITIALIZING'), bar = h('div', { class: 'boot-bar' }, ...cells), pct = h('span', {}, '0');
   const boot = h('div', { id: 'boot', 'aria-hidden': 'true' }, h('div', { class: 'stage' },

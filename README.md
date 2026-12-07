@@ -1,37 +1,20 @@
 # GONEXT_LEAF
 
-An early version of GONEXT with limited access compared to the full app.
+Open beta of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. Free to use, no time limit.
 
-**Website:** https://sickeningache.github.io/GONEXT_LEAF/
-**Discord:** https://discord.gg/XQgFRWExYW
+**Website:** https://sickeningache.github.io/GONEXT_LEAF/  
+**Discord:** https://discord.gg/ewGuqyFydj
 
 ## Download
+Get the latest `GONEXT_LEAF_X.Y.Z_SETUP.exe` from the [Releases page](../../releases/latest) or from the website.
 
-Get the latest installer from the [Releases page](https://github.com/sickeningache/GONEXT_LEAF/releases/latest), or from the website above.
-
-- Windows 10 or 11 (64-bit)
-- Works for 14 days from first launch
+- Windows 10 or 11, 64-bit
+- Installs for your own account, no administrator rights needed
 - Windows may show a SmartScreen warning because the app is not code-signed yet. Click "More info", then "Run anyway".
+- The app tells you inside its own window when an update is available. Updates are signed and checked before they are installed.
 
-## Verify your download
+## Patch notes
+See the [patch notes page](https://sickeningache.github.io/GONEXT_LEAF/patches.html).
 
-SHA-256 of `GONEXT_LEAF_1.0.0-TA_SETUP.exe`:
-
-``
-
-To check it in PowerShell, run `Get-FileHash .\GONEXT_LEAF_1.0.0-TA_SETUP.exe -Algorithm SHA256`. If the result is different, don't run the file and download it again.
-
-## Feedback and issues
-
-Found a bug or have an idea? Join the Discord and tell us: https://discord.gg/XQgFRWExYW
-
-## Credits
-
-- The pre-installed images for the overlay (the HENS333 bundle) are not made by me. They are known as Hens333's images, made by Lethia.
-- This is Zexov's modified version of the original build by Broosley and Evo, found in Hens' Discord.
-
-## About this repository
-
-This repository holds the download website and the releases. It does not contain the app's source code.
-
-Copyright © 2026 GONEXT. All rights reserved.
+---
+Not affiliated with or endorsed by Behaviour Interactive. Dead by Daylight is a trademark of its owner.
