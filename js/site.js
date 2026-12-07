@@ -10,7 +10,7 @@
     if (ready) { b.href = S.downloadUrl; b.setAttribute('aria-disabled', 'false'); b.setAttribute('download', S.fileName || ''); }
     else { b.textContent = 'COMING_SOON'; }
   }
-  if (ready) set('dl-meta', `${S.fileName}${S.size ? ' · ' + S.size + ' installed' : ''} · Windows 10 or 11, 64-bit`);
+  if (ready) set('dl-meta', `${S.fileName}${S.size ? ' · ' + S.size : ''} · Windows 10 or 11, 64-bit`);
   if (typeof S.discordUrl === 'string' && /^https:\/\/(discord\.gg|discord\.com\/invite)\/[\w-]+\/?$/.test(S.discordUrl)) {
     for (const id of ['dc-btn', 'dc-btn2']) { const b = $(id); if (b) { b.href = S.discordUrl; b.hidden = false; } }
     for (const id of ['feedback', 'nav-dc']) { const el = $(id); if (el) el.hidden = false; }
