@@ -3,7 +3,7 @@
 Open beta of GONEXT, a Dead by Daylight companion for Windows. It recognizes the map you are on, shows your callout picture for it in game, and keeps your ReShade files in order. Free to use, no time limit.
 
 **Website:** https://sickeningache.github.io/GONEXT_LEAF/  
-**Discord:** https://discord.gg/ewGuqyFydj
+**Discord:** https://discord.gg/aTckDZ8dXm
 
 ## Download
 Get the latest `GONEXT_LEAF_X.Y.Z_SETUP.exe` from the [Releases page](../../releases/latest) or from the website.
