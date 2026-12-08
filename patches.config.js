@@ -2,6 +2,17 @@
 // The app's update card links to patches.html#v<version>, so `version` must match the release (1.0.0, 1.1.0, ...).
 window.PATCHES = [
   {
+    version: '1.0.3',
+    date: '2026-12-08',
+    title: 'Shortcuts and credits',
+    notes: [
+      'The hide / show overlay shortcut can now be changed in Settings, next to the map search shortcut, in one Shortcuts panel.',
+      'The overlay page now shows the correct hide shortcut instead of an old one.',
+      'The built-in map callouts are now credited: made by Lethia, shared by Hens333, used with permission.',
+      'Removed leftover Windows notification code. The app never shows anything outside its own window.',
+    ],
+  },
+  {
     version: '1.0.2',
     date: '2026-12-07',
     title: 'Map search and update card',

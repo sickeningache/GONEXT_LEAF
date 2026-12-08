@@ -17,4 +17,5 @@ Get the latest `GONEXT_LEAF_X.Y.Z_SETUP.exe` from the [Releases page](../../rele
 See the [patch notes page](https://sickeningache.github.io/GONEXT_LEAF/patches.html).
 
 ---
+Built-in map callouts by Lethia, shared by Hens333, used with permission.  
 Not affiliated with or endorsed by Behaviour Interactive. Dead by Daylight is a trademark of its owner.
