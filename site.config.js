@@ -7,7 +7,7 @@ window.SITE = {
   downloadUrl: 'https://github.com/sickeningache/GONEXT_LEAF/releases/download/V1.0.3/GONEXT_LEAF_1.0.3_SETUP.exe',                 // empty = the button shows COMING_SOON
   fileName: 'GONEXT_LEAF_1.0.3_SETUP.exe',
   size: '346 MB',                      // installed size: Properties > Size of the installed GONEXT_LEAF folder
-  discordUrl: 'https://discord.gg/ewGuqyFydj',                  // Discord invite link (https://discord.gg/...). Empty = the Join buttons and the FEEDBACK section are hidden
+  discordUrl: 'https://discord.gg/aTckDZ8dXm',                  // Discord invite link (https://discord.gg/...). Empty = the Join buttons and the FEEDBACK section are hidden
   contact: '',                     // e.g. a Discord invite or an email address; empty = hidden
   screenshots: [],                 // e.g. [{ src: 'assets/overlay.png', caption: 'OVERLAY' }]
 };
