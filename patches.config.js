@@ -2,6 +2,16 @@
 // The app's update card links to patches.html#v<version>, so `version` must match the release (1.0.0, 1.1.0, ...).
 window.PATCHES = [
   {
+    version: '1.0.4',
+    date: '2026-12-09',
+    title: 'Discord and Christmas',
+    notes: [
+      'Added a Join the Discord button in Settings.',
+      'Map detection now recognises the Christmas event loading screen.',
+      'The installer no longer leaves a leftover folder behind in AppData.',
+    ],
+  },
+  {
     version: '1.0.3',
     date: '2026-12-08',
     title: 'Shortcuts and credits',
